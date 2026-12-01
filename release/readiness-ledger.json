@@ -1,0 +1,60 @@
+{
+  "run": "Orison night readiness 2042-04-16",
+  "assets": [
+    {
+      "asset_id": "ORR-17",
+      "bay": "Aster",
+      "service_by": "2042-04-18",
+      "priority": "CRITICAL",
+      "selected_at": "2042-04-16T20:10Z",
+      "result": "FAIL",
+      "operator": "Lin",
+      "usable_check_count": 2,
+      "status": "CHECK_FAILURE"
+    },
+    {
+      "asset_id": "ORR-03",
+      "bay": "Boreal",
+      "service_by": "2042-04-15",
+      "priority": "STANDARD",
+      "selected_at": "2042-04-16T19:05Z",
+      "result": "PASS",
+      "operator": "Mora",
+      "usable_check_count": 2,
+      "status": "SERVICE_DUE"
+    },
+    {
+      "asset_id": "ORR-11",
+      "bay": "Cygnus",
+      "service_by": "2042-04-16",
+      "priority": "STANDARD",
+      "selected_at": "2042-04-16T22:00Z",
+      "result": "PASS",
+      "operator": "Vega",
+      "usable_check_count": 1,
+      "status": "SERVICE_DUE"
+    },
+    {
+      "asset_id": "ORR-29",
+      "bay": "Aster",
+      "service_by": "2042-04-20",
+      "priority": "CRITICAL",
+      "selected_at": null,
+      "result": null,
+      "operator": null,
+      "usable_check_count": 0,
+      "status": "NO_VALID_CHECK"
+    },
+    {
+      "asset_id": "ORR-42",
+      "bay": "Boreal",
+      "service_by": "2042-04-19",
+      "priority": "STANDARD",
+      "selected_at": null,
+      "result": null,
+      "operator": null,
+      "usable_check_count": 0,
+      "status": "NO_VALID_CHECK"
+    }
+  ]
+}
